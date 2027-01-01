@@ -40,7 +40,7 @@ See `ref/plan.md` for the full roadmap, phase breakdown, anti-hack audit, and de
 
 ## Build
 
-Pinned to `leanprover/lean4:v4.31.0-rc1` and Mathlib `v4.31.0-rc1` (see `lean-toolchain` and `lakefile.toml`).
+Pinned to `leanprover/lean4:v4.35.0-rc1` and Mathlib `v4.35.0-rc1` (see `lean-toolchain` and `lakefile.toml`).
 
 ```bash
 lake build Jacobian.Challenge                    # the public target
