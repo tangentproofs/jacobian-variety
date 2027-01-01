@@ -1349,8 +1349,9 @@ adjacent lifted endpoints related by `SideRel`.
 theorem polygon4g_quotient_path_finite_lift_subdivision
     (g : ℕ) (σ : C(stdSimplex ℝ (Fin 2), Polygon4g (g + 1))) :
     Nonempty (Polygon4gQuotientPathFiniteLiftSubdivision g σ) := by
-  -- Missing topology: compactness of the interval plus quotient charts
-  -- admitting local disk lifts.
+  -- Unresolved: quotient surface charts need not admit sections into DiskC.
+  -- Infinitely oscillating edge crossings obstruct the proposed finite lifts;
+  -- see ref/finite-disk-lift-obstruction.md (argument not yet formalized).
   sorry
 
 /--
