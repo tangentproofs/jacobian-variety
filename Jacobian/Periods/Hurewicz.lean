@@ -4983,7 +4983,7 @@ theorem edgeChain_sum_singular_boundary_decomposition_scalar_coefficient_zero
     _ = ∑ e : Fin (2 * (g + 1)), v e • edgeChain g e := hB
 
 /--
-Architectural axiom: edge-chain singular-boundary independence.
+Edge-chain singular-boundary independence (open geometric proof).
 
 If a singular 2-chain `B` has boundary
 `∂B = ∑ e, v e • edgeChain g e`, then each target coordinate of `v`
